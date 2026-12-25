@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>من نحن | خير البلد</title>
+  <meta name="description" content="حكاية خير البلد وطريقة اختيارنا للمنتجات وإجابات أشهر الأسئلة عن التوصيل.">
+  <link rel="icon" href="images/cart.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@600;800&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="wrap" aria-label="القائمة الرئيسية">
+      <a class="logo" href="index.html">خير البلد</a>
+      <button type="button" id="theme" aria-label="تبديل الوضع الليلي">◐</button>
+      <button type="button" id="menu" aria-expanded="false" aria-controls="links">القائمة</button>
+      <ul id="links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="products.html">المنتجات</a></li>
+        <li><a href="offers.html">العروض</a></li>
+        <li><a href="about.html" aria-current="page">من نحن</a></li>
+        <li><a href="contact.html">تواصل معنا</a></li>
+        <li><a href="cart.html">السلة <span class="badge">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="awning" aria-hidden="true"></div>
+  <main>
+  <section class="page-head"><div class="wrap"><h1>من نحن</h1><p>محل حارة بأسلوب النهارده.</p></div></section>
+  <section class="wrap section">
+    <h2>حكايتنا</h2>
+    <div class="split"><p>خير البلد سوبر ماركت فكرته بسيطة: اللي تاكله في بيتك يكون طازج وسعره مكتوب قدامك. بنستلم الخضار والفاكهة كل صبح، وبنفرز كل صندوق قبل ما يتعرض.</p><img src="images/carrot.webp" alt="جزرة طازجة" width="256" height="256"></div>
+  </section>
+  <section class="wrap section">
+    <h2>أسئلة متكررة</h2>
+    <div class="faq">
+      <div class="item"><h3><button type="button" aria-expanded="false">مواعيد التوصيل إيه؟</button></h3><p hidden>كل يوم من 9 الصبح لحد 11 بالليل.</p></div>
+      <div class="item"><h3><button type="button" aria-expanded="false">الدفع إزاي؟</button></h3><p hidden>كاش عند الاستلام.</p></div>
+      <div class="item"><h3><button type="button" aria-expanded="false">لو في منتج مش عاجبني؟</button></h3><p hidden>رجّعه للمندوب وقت الاستلام ومش هتدفع تمنه.</p></div>
+    </div>
+  </section>
+  </main>
+  <footer class="footer"><div class="wrap">
+    <p class="logo">خير البلد</p>
+    <nav aria-label="روابط التذييل"><a href="index.html">الرئيسية</a><a href="products.html">المنتجات</a><a href="offers.html">العروض</a><a href="about.html">من نحن</a><a href="contact.html">تواصل معنا</a><a href="cart.html">السلة</a></nav>
+    <p>جميع الحقوق محفوظة © 2026</p>
+  </div></footer>
+  <div id="toast" role="status"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

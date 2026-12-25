@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تواصل معنا | خير البلد</title>
+  <meta name="description" content="ابعت لخير البلد استفسارك أو شكواك، واعرف العنوان ومواعيد العمل.">
+  <link rel="icon" href="images/cart.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@600;800&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="wrap" aria-label="القائمة الرئيسية">
+      <a class="logo" href="index.html">خير البلد</a>
+      <button type="button" id="theme" aria-label="تبديل الوضع الليلي">◐</button>
+      <button type="button" id="menu" aria-expanded="false" aria-controls="links">القائمة</button>
+      <ul id="links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="products.html">المنتجات</a></li>
+        <li><a href="offers.html">العروض</a></li>
+        <li><a href="about.html">من نحن</a></li>
+        <li><a href="contact.html" aria-current="page">تواصل معنا</a></li>
+        <li><a href="cart.html">السلة <span class="badge">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="awning" aria-hidden="true"></div>
+  <main>
+  <section class="page-head"><div class="wrap"><h1>تواصل معنا</h1><p>اكتب رسالتك وبياناتك.</p></div></section>
+  <section class="wrap section">
+    <div class="split">
+    <form id="contact-form" class="form" novalidate>
+      <div class="field"><label for="name">الاسم</label><input id="name" name="name" type="text" autocomplete="name"><small class="error" id="name-error"></small></div>
+      <div class="field"><label for="email">البريد الإلكتروني</label><input id="email" name="email" type="email" dir="ltr" autocomplete="email"><small class="error" id="email-error"></small></div>
+      <div class="field"><label for="phone">رقم الموبايل</label><input id="phone" name="phone" type="tel" dir="ltr" autocomplete="tel"><small class="error" id="phone-error"></small></div>
+      <div class="field"><label for="message">رسالتك</label><textarea id="message" name="message" rows="5"></textarea><small class="error" id="message-error"></small></div>
+      <button class="btn" type="submit">إرسال الرسالة</button>
+      <p class="success" role="status" hidden>بياناتك سليمة وتم استلام الرسالة (نسخة تجريبية: الموقع بدون سيرفر).</p>
+    </form>
+    <div><h2>المحل</h2><p>الإسكندرية، مصر</p><p>يومياً من 9 ص إلى 11 م</p></div>
+    </div>
+  </section>
+  </main>
+  <footer class="footer"><div class="wrap">
+    <p class="logo">خير البلد</p>
+    <nav aria-label="روابط التذييل"><a href="index.html">الرئيسية</a><a href="products.html">المنتجات</a><a href="offers.html">العروض</a><a href="about.html">من نحن</a><a href="contact.html">تواصل معنا</a><a href="cart.html">السلة</a></nav>
+    <p>جميع الحقوق محفوظة © 2026</p>
+  </div></footer>
+  <div id="toast" role="status"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

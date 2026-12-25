@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>سلة المشتريات | خير البلد</title>
+  <meta name="description" content="راجع مشترياتك في خير البلد وعدّل الكميات واعرف الإجمالي.">
+  <link rel="icon" href="images/cart.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@600;800&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="wrap" aria-label="القائمة الرئيسية">
+      <a class="logo" href="index.html">خير البلد</a>
+      <button type="button" id="theme" aria-label="تبديل الوضع الليلي">◐</button>
+      <button type="button" id="menu" aria-expanded="false" aria-controls="links">القائمة</button>
+      <ul id="links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="products.html">المنتجات</a></li>
+        <li><a href="offers.html">العروض</a></li>
+        <li><a href="about.html">من نحن</a></li>
+        <li><a href="contact.html">تواصل معنا</a></li>
+        <li><a href="cart.html" aria-current="page">السلة <span class="badge">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="awning" aria-hidden="true"></div>
+  <main>
+  <section class="page-head"><div class="wrap"><h1>سلة المشتريات</h1><p>عدّل الكميات قبل ما تأكد.</p></div></section>
+  <section class="wrap section">
+    <ul id="cart-list"></ul>
+    <p id="cart-empty">السلة فاضية. <a href="products.html">ابدأ التسوق من صفحة المنتجات</a>.</p>
+    <div id="cart-summary" hidden><p>الإجمالي: <strong id="total"></strong></p><button type="button" class="btn line-dark" id="clear">تفريغ السلة</button></div>
+  </section>
+  </main>
+  <footer class="footer"><div class="wrap">
+    <p class="logo">خير البلد</p>
+    <nav aria-label="روابط التذييل"><a href="index.html">الرئيسية</a><a href="products.html">المنتجات</a><a href="offers.html">العروض</a><a href="about.html">من نحن</a><a href="contact.html">تواصل معنا</a><a href="cart.html">السلة</a></nav>
+    <p>جميع الحقوق محفوظة © 2026</p>
+  </div></footer>
+  <div id="toast" role="status"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>المنتجات | خير البلد</title>
+  <meta name="description" content="تصفح فاكهة وخضار وألبان ومخبوزات خير البلد، وابحث وفلتر وأضف للسلة.">
+  <link rel="icon" href="images/cart.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@600;800&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="wrap" aria-label="القائمة الرئيسية">
+      <a class="logo" href="index.html">خير البلد</a>
+      <button type="button" id="theme" aria-label="تبديل الوضع الليلي">◐</button>
+      <button type="button" id="menu" aria-expanded="false" aria-controls="links">القائمة</button>
+      <ul id="links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="products.html" aria-current="page">المنتجات</a></li>
+        <li><a href="offers.html">العروض</a></li>
+        <li><a href="about.html">من نحن</a></li>
+        <li><a href="contact.html">تواصل معنا</a></li>
+        <li><a href="cart.html">السلة <span class="badge">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="awning" aria-hidden="true"></div>
+  <main>
+  <section class="page-head"><div class="wrap"><h1>المنتجات</h1><p>ابحث عن اللي محتاجه أو اختار قسم.</p></div></section>
+  <section class="wrap section">
+    <label class="sr" for="search">ابحث عن منتج</label>
+    <input id="search" type="search" placeholder="ابحث عن منتج، مثلاً: لبن">
+    <div class="filters"><button type="button" data-filter="all" aria-pressed="true">الكل</button><button type="button" data-filter="fruit" aria-pressed="false">فاكهة</button><button type="button" data-filter="veg" aria-pressed="false">خضار</button><button type="button" data-filter="dairy" aria-pressed="false">ألبان وبيض</button><button type="button" data-filter="bakery" aria-pressed="false">مخبوزات</button><button type="button" data-filter="pantry" aria-pressed="false">بقالة</button></div>
+    <p id="empty" hidden>مفيش منتج بالاسم ده. جرّب كلمة تانية أو اختار «الكل».</p>
+    <div class="grid">
+      <article class="card" data-id="apple" data-name="تفاح أحمر" data-price="65" data-cat="fruit">
+        <img src="images/apple.webp" alt="تفاح أحمر" width="256" height="256" loading="lazy">
+        <h3>تفاح أحمر</h3>
+        <p class="unit">كيلو</p>
+        <p class="price"><strong>65 ج</strong></p>
+        <button type="button" class="btn add">أضف للسلة</button>
+      </article>
+      <article class="card" data-id="banana" data-name="موز بلدي" data-price="35" data-cat="fruit">
+        <img src="images/banana.webp" alt="موز بلدي" width="256" height="256" loading="lazy">
+        <h3>موز بلدي</h3>
+        <p class="unit">كيلو</p>
+        <p class="price"><strong>35 ج</strong></p>
+        <button type="button" class="btn add">أضف للسلة</button>
+      </article>
+      <article class="card" data-id="orange" data-name="برتقال" data-price="20" data-cat="fruit">
+        <img src="images/orange.webp" alt="برتقال" width="256" height="256" loading="lazy">
+        <h3>برتقال</h3>
+        <p class="unit">كيلو</p>
+        <p class="price"><strong>20 ج</strong></p>
+        <button type="button" class="btn add">أضف للسلة</button>
+      </article>
+      <article class="card" data-id="tomato" data-name="طماطم" data-price="18" data-cat="veg">
+        <img src="images/tomato.webp" alt="طماطم" width="256" height="256" loading="lazy">
+        <h3>طماطم</h3>
+        <p class="unit">كيلو</p>
+        <p class="price"><strong>18 ج</strong></p>
+        <button type="button" class="btn add">أضف للسلة</button>
+      </article>
+      <article class="card" data-id="carrot" data-name="جزر" data-price="22" data-cat="veg">
+        <img src="images/carrot.webp" alt="جزر" width="256" height="256" loading="lazy">
+        <h3>جزر</h3>
+        <p class="unit">كيلو</p>
+        <p class="price"><strong>22 ج</strong></p>
+        <button type="button" class="btn add">أضف للسلة</button>
+      </article>
+      <article class="card" data-id="broccoli" data-name="بروكلي" data-price="40" data-cat="veg">
+        <img src="images/broccoli.webp" alt="بروكلي" width="256" height="256" loading="lazy">
+        <h3>بروكلي</h3>
+        <p class="unit">قطعة</p>
+        <p class="price"><strong>40 ج</strong></p>
+        <button type="button" class="btn add">أضف للسلة</button>
+      </article>
+      <article class="card" data-id="milk" data-name="لبن طازج" data-price="42" data-cat="dairy">
+        <img src="images/milk.webp" alt="لبن طازج" width="256" height="256" loading="lazy">
+        <h3>لبن طازج</h3>
+        <p class="unit">لتر</p>
+        <p class="price"><strong>42 ج</strong></p>
+        <button type="button" class="btn add">أضف للسلة</button>
+      </article>
+      <article class="card" data-id="cheese" data-name="جبنة رومي" data-price="95" data-cat="dairy">
+        <img src="images/cheese.webp" alt="جبنة رومي" width="256" height="256" loading="lazy">
+        <h3>جبنة رومي</h3>
+        <p class="unit">ربع كيلو</p>
+        <p class="price"><strong>95 ج</strong></p>
+        <button type="button" class="btn add">أضف للسلة</button>
+      </article>
+      <article class="card" data-id="eggs" data-name="بيض بلدي" data-price="80" data-cat="dairy">
+        <img src="images/eggs.webp" alt="بيض بلدي" width="256" height="256" loading="lazy">
+        <h3>بيض بلدي</h3>
+        <p class="unit">12 بيضة</p>
+        <p class="price"><strong>80 ج</strong></p>
+        <button type="button" class="btn add">أضف للسلة</button>
+      </article>
+      <article class="card" data-id="bread" data-name="عيش فينو" data-price="25" data-cat="bakery">
+        <img src="images/bread.webp" alt="عيش فينو" width="256" height="256" loading="lazy">
+        <h3>عيش فينو</h3>
+        <p class="unit">كيس</p>
+        <p class="price"><strong>25 ج</strong></p>
+        <button type="button" class="btn add">أضف للسلة</button>
+      </article>
+      <article class="card" data-id="croissant" data-name="كرواسون" data-price="18" data-cat="bakery">
+        <img src="images/croissant.webp" alt="كرواسون" width="256" height="256" loading="lazy">
+        <h3>كرواسون</h3>
+        <p class="unit">قطعة</p>
+        <p class="price"><strong>18 ج</strong></p>
+        <button type="button" class="btn add">أضف للسلة</button>
+      </article>
+      <article class="card" data-id="honey" data-name="عسل نحل" data-price="150" data-cat="pantry">
+        <img src="images/honey.webp" alt="عسل نحل" width="256" height="256" loading="lazy">
+        <h3>عسل نحل</h3>
+        <p class="unit">برطمان</p>
+        <p class="price"><strong>150 ج</strong></p>
+        <button type="button" class="btn add">أضف للسلة</button>
+      </article>
+    </div>
+  </section>
+  </main>
+  <footer class="footer"><div class="wrap">
+    <p class="logo">خير البلد</p>
+    <nav aria-label="روابط التذييل"><a href="index.html">الرئيسية</a><a href="products.html">المنتجات</a><a href="offers.html">العروض</a><a href="about.html">من نحن</a><a href="contact.html">تواصل معنا</a><a href="cart.html">السلة</a></nav>
+    <p>جميع الحقوق محفوظة © 2026</p>
+  </div></footer>
+  <div id="toast" role="status"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
